@@ -1,0 +1,5 @@
+name: BetaPlayerList
+main: com.rigumi.playerlistbukkit.BetaPlayerListPlugin
+version: 1.0.0
+author: Rigumi
+description: Companion plugin for Beta Player List mod (responds to list requests)
